@@ -1,0 +1,31 @@
+{
+  "train_X": [
+    {"device": "existing", "country": "domestic", "amount": "medium", "time_of_day": "day", "recipient": "existing", "ip_change": "no", "account_age": "old", "cash_service": "no", "otp_reissue": "no"},
+    {"device": "existing", "country": "domestic", "amount": "low", "time_of_day": "day", "recipient": "existing", "ip_change": "no", "account_age": "old", "cash_service": "no", "otp_reissue": "no"},
+    {"device": "existing", "country": "domestic", "amount": "medium", "time_of_day": "night", "recipient": "existing", "ip_change": "no", "account_age": "old", "cash_service": "no", "otp_reissue": "no"},
+    {"device": "existing", "country": "domestic", "amount": "low", "time_of_day": "day", "recipient": "existing", "ip_change": "no", "account_age": "old", "cash_service": "no", "otp_reissue": "no"},
+    
+    {"device": "new", "country": "domestic", "amount": "very_high", "time_of_day": "day", "recipient": "new", "ip_change": "yes", "account_age": "old", "cash_service": "yes", "otp_reissue": "no"},
+    {"device": "new", "country": "domestic", "amount": "very_high", "time_of_day": "day", "recipient": "new", "ip_change": "yes", "account_age": "old", "cash_service": "yes", "otp_reissue": "no"},
+    {"device": "new", "country": "domestic", "amount": "high", "time_of_day": "night", "recipient": "new", "ip_change": "yes", "account_age": "old", "cash_service": "yes", "otp_reissue": "no"},
+    
+    {"device": "new", "country": "domestic", "amount": "high", "time_of_day": "day", "recipient": "existing", "ip_change": "no", "account_age": "new", "cash_service": "yes", "otp_reissue": "yes"},
+    {"device": "new", "country": "domestic", "amount": "high", "time_of_day": "day", "recipient": "existing", "ip_change": "no", "account_age": "new", "cash_service": "yes", "otp_reissue": "yes"},
+    {"device": "new", "country": "domestic", "amount": "medium", "time_of_day": "day", "recipient": "existing", "ip_change": "no", "account_age": "new", "cash_service": "yes", "otp_reissue": "yes"}
+  ],
+  "train_y": [
+    "normal", "normal", "normal", "normal",
+    "voice_phishing", "voice_phishing", "voice_phishing",
+    "loan_fraud", "loan_fraud", "loan_fraud"
+  ],
+  "test_X": [
+    {"device": "existing", "country": "domestic", "amount": "medium", "time_of_day": "day", "recipient": "existing", "ip_change": "no", "account_age": "old", "cash_service": "no", "otp_reissue": "no"},
+    {"device": "new", "country": "domestic", "amount": "very_high", "time_of_day": "day", "recipient": "new", "ip_change": "yes", "account_age": "old", "cash_service": "yes", "otp_reissue": "no"},
+    {"device": "new", "country": "foreign", "amount": "medium", "time_of_day": "night", "recipient": "new", "ip_change": "yes", "account_age": "new", "cash_service": "no", "otp_reissue": "no"}
+  ],
+  "test_y": [
+    "normal",
+    "voice_phishing",
+    "smishing"
+  ]
+}
